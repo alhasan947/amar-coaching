@@ -1,0 +1,7 @@
+.next/
+node_modules/
+out/
+build/
+coverage/
+package-lock.json
+coaching_website_antigravity_full_plan.md

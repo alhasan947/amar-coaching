@@ -1,0 +1,30 @@
+/* Design tokens for Minimal & Elegant Sage Green / Charcoal theme */
+:root {
+  --bg-primary: #f7f7f4;
+  --bg-secondary: #eceee9;
+  --bg-card: #fcfcfa;
+  --text-primary: #1f2421;
+  --text-secondary: #525b56;
+  --border-subtle: #d8ddd6;
+  --accent-primary: #5e7f6b;
+  --accent-primary-hover: #4e6b59;
+  --accent-soft: #e6efe9;
+  --status-success: #2f7a4d;
+  --status-warning: #a16207;
+  --status-danger: #b42318;
+}
+
+.dark {
+  --bg-primary: #161917;
+  --bg-secondary: #202522;
+  --bg-card: #252b27;
+  --text-primary: #eef1ee;
+  --text-secondary: #aeb7b1;
+  --border-subtle: #343d37;
+  --accent-primary: #7ca089;
+  --accent-primary-hover: #8fb29c;
+  --accent-soft: #26352c;
+  --status-success: #58b87d;
+  --status-warning: #eab308;
+  --status-danger: #f87171;
+}
